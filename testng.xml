@@ -1,0 +1,22 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="NSE Stock Suite" parallel="tests" thread-count="2">
+
+    <test name="Chrome Test">
+        <parameter name="browser" value="chrome"/>
+        <parameter name="testDataFile" value="src/test/resources/test-data/stockData.json"/>
+        <parameter name="stockName" value="RCOM"/>
+        <classes>
+            <class name="com.automation.nse.tests.StockTest"/>
+        </classes>
+    </test>
+
+    <test name="Edge Test">
+        <parameter name="browser" value="edge"/>
+        <parameter name="testDataFile" value="src/test/resources/test-data/stockData.json"/>
+        <parameter name="stockName" value="RCOM"/>
+        <classes>
+            <class name="com.automation.nse.tests.StockTest"/>
+        </classes>
+    </test>
+
+</suite>
